@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "政务AI算力平台招投标商机雷达"
+display_name_en: "Government AI Computing Platform Opportunity Radar"
+short_description: "发现政务AI算力平台招采线索并核验建设范围与技术服务边界"
+description: "查询政务AI算力平台招采公告，区分智算硬件、网络存储、资源调度、训练推理、系统集成、算力服务、安全保障和运营维护；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $government-ai-computing-platform-procurement-radar 查找政务AI算力平台招采线索，按公告核验建设模式、平台组件和服务边界。"
+examples_zh:
+  - "查全国近30天政务AI算力平台采购公告，先看第1页。"
+  - "查浙江政务智算平台建设和扩容项目，区分硬件资源、调度平台、训练推理工具与集成服务。"
+  - "分析近6个月政务AI算力平台采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide government AI computing platform procurement notices from the past 30 days, starting with page one."
+  - "Find government intelligent computing platform construction and expansion projects in Zhejiang, separating hardware, scheduling, training and inference tools, and integration services."
+  - "Analyze the regional distribution of government AI computing platform notices over six months, stating sample limits."
+interface:
+  display_name: "政务AI算力平台招投标商机雷达"
+  short_description: "发现政务AI算力平台招采线索并核验建设范围与技术服务边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $government-ai-computing-platform-procurement-radar 查找政务AI算力平台招采线索。"
